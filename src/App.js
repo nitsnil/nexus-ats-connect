@@ -1,4 +1,4 @@
-import { useState, useEffect, useRef } from "react";
+import { useState, useRef } from "react";
 
 const MOCK_CLIENTS = [
   { id: 1, name: "Infosys Limited", spoc: "Priya Sharma", plan: "Enterprise", companyType: "Enterprise JP", companyId: "CMP-10291", ats: "workday", status: "Active", onboarded: "2024-01-15" },
@@ -372,17 +372,6 @@ function ConnectMethodTab({ client }) {
   );
 }
 
-const NAUKRI_FIELDS = [
-  { key: "willingToTravel", label: "Willing to travel", type: "Single choice", options: ["Yes", "No"] },
-  { key: "twoWheelerLicense", label: "Two-wheeler license", type: "Single choice", options: ["Yes", "No"] },
-  { key: "languagesKnown", label: "Languages known", type: "Multiple choice", options: ["Hindi", "English", "Tamil", "Telugu", "Kannada", "Marathi", "Bengali"] },
-  { key: "shiftPreference", label: "Shift preference", type: "Single choice", options: ["Day", "Night", "Rotational"] },
-  { key: "englishProficiency", label: "English proficiency", type: "Single choice", options: ["Basic", "Conversational", "Fluent", "Native"] },
-  { key: "noticePeriod", label: "Notice period", type: "Single choice", options: ["Immediate", "15 days", "30 days", "60 days", "90 days"] },
-  { key: "currentCTC", label: "Current CTC", type: "Short answer" },
-  { key: "expectedCTC", label: "Expected CTC", type: "Short answer" },
-  { key: "relocate", label: "Open to relocation", type: "Single choice", options: ["Yes", "No", "Maybe"] },
-];
 
 const TYPE_ICONS = { "Single choice": "◉", "Multiple choice": "☑", "Short answer": "✏" };
 
